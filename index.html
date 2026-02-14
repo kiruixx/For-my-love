@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>С Днём Святого Валентина ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff4e50, #fc913a);
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            position: relative;
+            top: 50%;
+            transform: translateY(-50%);
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto 20px;
+            line-height: 1.6;
+        }
+
+        .heart {
+            font-size: 80px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        button {
+            background: white;
+            color: #ff4e50;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ffe6e6;
+        }
+
+        .hidden {
+            display: none;
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>С Днём Святого Валентина, любимая!</h1>
+    <p>
+        Ты — мой свет, моя поддержка и самое тёплое чувство в этом мире.
+        Спасибо тебе за каждый момент, за улыбки и за то, что ты рядом.
+    </p>
+
+    <button onclick="showMessage()">Нажми сюда</button>
+
+    <div id="secret" class="hidden">
+        Я люблю тебя сильнее с каждым днём.  
+        И это только начало нашей истории ❤️
+    </div>
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("secret").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
